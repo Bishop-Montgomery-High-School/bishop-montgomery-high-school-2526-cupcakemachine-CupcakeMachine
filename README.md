@@ -35,10 +35,3 @@ Rules:
 3. After a successful order:
     - subtract cupcakes ordered from `cupcakesInMachine`
     - increase `nextOrderNumber` by 1
-
----
-
-## Running Tests Locally (optional)
-If you have Gradle installed, you can run:
-```bash
-./gradlew test
